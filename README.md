@@ -1,6 +1,6 @@
-<a href="https://dreamlab-ai.com/"><img src="profile/assets/hero.svg" width="100%" alt="DreamLab AI. Applied Innovation Lab in the UK Lake District."></a>
+<a href="https://dreamlab-ai.com/"><img src="profile/assets/hero.svg" width="100%" alt="dreamlab AI. Applied Innovation Lab in the UK Lake District."></a>
 
-# DreamLab AI: GitHub Organisation Profile
+# dreamlab AI: GitHub Organisation Profile
 
 This repository holds the public organisation profile and shared GitHub configuration for [**DreamLab-AI**](https://github.com/DreamLab-AI).
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 202" width="1000" height="202" role="img" aria-labelledby="t d">
-<title id="t">What DreamLab AI builds</title>
+<title id="t">What dreamlab AI builds</title>
 <desc id="d">Agent meshes: Governed agent runtimes with humans in the loop; Shared semantics: OWL 2 EL reasoning over Markdown knowledge graphs; Sovereign data: Solid pods and did:nostr identity, written in Rust; Spatial and applied R&amp;D: 3D/XR collaboration and 40+ specialists in Cumbria.</desc>
 <defs><style>
 .in{opacity:0;animation:rise .7s ease-out forwards}

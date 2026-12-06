@@ -1,10 +1,10 @@
-<a href="https://dreamlab-ai.com/"><img src="assets/hero.svg" width="100%" alt="DreamLab AI. Applied Innovation Lab in the UK Lake District. Agent meshes, semantics, sovereign data, XR."></a>
+<a href="https://dreamlab-ai.com/"><img src="assets/hero.svg" width="100%" alt="dreamlab AI. Applied Innovation Lab in the UK Lake District. Agent meshes, semantics, sovereign data, XR."></a>
 
-**DreamLab AI** is an Applied Innovation Lab in the UK Lake District. We build open-source infrastructure for governed AI agent meshes, formal semantics, self-sovereign data and immersive XR, working alongside a network of 40+ deep-tech specialists.
+**dreamlab AI** is an Applied Innovation Lab in the UK Lake District. We build open-source infrastructure for governed AI agent meshes, formal semantics, self-sovereign data and immersive XR, working alongside a network of 40+ deep-tech specialists.
 
 Our engineering estate connects through [VisionFlow](https://www.visionflow.info/): agents work over shared knowledge while people keep cryptographic authority over identity, storage and accepted knowledge.
 
-<img src="assets/pillars.svg" width="100%" alt="What DreamLab AI builds: agent meshes, shared semantics, sovereign data, spatial and applied R&D.">
+<img src="assets/pillars.svg" width="100%" alt="What dreamlab AI builds: agent meshes, shared semantics, sovereign data, spatial and applied R&D.">
 
 ## Architecture
 
