@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" width="1000" height="318" role="img" aria-labelledby="t d">
+<title id="t">VisionFlow open-source stack</title>
+<desc id="d">Four layers of the DreamLab AI VisionFlow open-source stack: Author and Reason (ontomark, VisionClaw, loom), Execute and Govern (agentbox, stratum, dream-engine), Own and Exchange (solid-pod-rs, nostr-rust-forum, sidestr-rs), and Spatial and Harness (codescape, Vitrine, sealmap), resting on did:nostr, OWL 2 EL, Solid LDP/WAC and Rust/WASM/Nix.</desc>
+<defs>
+<linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#11162a"/></linearGradient>
+<linearGradient id="bus" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="0.35" stop-color="#a855f7"/><stop offset="0.7" stop-color="#fbbf24"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<style>
+.in{opacity:0;animation:rise .65s ease-out forwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.b{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:26 74;animation:flow 2.2s linear infinite}
+.busflow{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:14 86;animation:flow 4.2s linear infinite}
+@keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in{opacity:1!important}}
+</style>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="317" rx="14" fill="url(#sbg)" stroke="#30363d"/>
+<path d="M0.5 40.5H999.5" stroke="#253358"/>
+<circle cx="24" cy="20.5" r="5" fill="#22d3ee"/>
+<circle cx="40" cy="20.5" r="5" fill="#a855f7"/>
+<circle cx="56" cy="20.5" r="5" fill="#e879f9"/>
+<text x="500" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#c9d1d9">visionflow · dreamlab-ai open-source architecture</text>
+<line x1="246" y1="122" x2="266" y2="122" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M246 122L266 122" stroke="#60a5fa" style="animation-delay:-0.00s"/>
+<path d="M253.5 118.5L258.5 122L253.5 125.5" fill="none" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="246" y1="173" x2="266" y2="173" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M246 173L266 173" stroke="#60a5fa" style="animation-delay:-0.40s"/>
+<path d="M253.5 169.5L258.5 173L253.5 176.5" fill="none" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="246" y1="224" x2="266" y2="224" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M246 224L266 224" stroke="#60a5fa" style="animation-delay:-0.80s"/>
+<path d="M253.5 220.5L258.5 224L253.5 227.5" fill="none" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="488" y1="122" x2="508" y2="122" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M488 122L508 122" stroke="#a855f7" style="animation-delay:-0.65s"/>
+<path d="M495.5 118.5L500.5 122L495.5 125.5" fill="none" stroke="#a855f7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="488" y1="173" x2="508" y2="173" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M488 173L508 173" stroke="#a855f7" style="animation-delay:-1.05s"/>
+<path d="M495.5 169.5L500.5 173L495.5 176.5" fill="none" stroke="#a855f7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="488" y1="224" x2="508" y2="224" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M488 224L508 224" stroke="#a855f7" style="animation-delay:-1.45s"/>
+<path d="M495.5 220.5L500.5 224L495.5 227.5" fill="none" stroke="#a855f7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="730" y1="122" x2="750" y2="122" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M730 122L750 122" stroke="#fbbf24" style="animation-delay:-1.30s"/>
+<path d="M737.5 118.5L742.5 122L737.5 125.5" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="730" y1="173" x2="750" y2="173" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M730 173L750 173" stroke="#fbbf24" style="animation-delay:-1.70s"/>
+<path d="M737.5 169.5L742.5 173L737.5 176.5" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<line x1="730" y1="224" x2="750" y2="224" stroke="#253358" stroke-width="1.5"/>
+<path class="b" pathLength="100" d="M730 224L750 224" stroke="#fbbf24" style="animation-delay:-2.10s"/>
+<path d="M737.5 220.5L742.5 224L737.5 227.5" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<g class="in" style="animation-delay:0.00s">
+<rect x="24" y="58" width="222" height="204" rx="12" fill="#111827" stroke="#253358"/>
+<rect x="38" y="58" width="44" height="3" rx="1.5" fill="#60a5fa"/>
+<text x="38" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" font-weight="600" fill="#60a5fa">01 · AUTHOR &amp; REASON</text>
+<rect x="36" y="100" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="48" cy="115.5" r="3" fill="#60a5fa"/>
+<text x="57" y="119.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">ontomark</text>
+<text x="46" y="135" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">OWL 2 EL in Markdown</text>
+<rect x="36" y="151" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="48" cy="166.5" r="3" fill="#60a5fa"/>
+<text x="57" y="170.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">VisionClaw</text>
+<text x="46" y="186" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">3D/XR graph + CUDA</text>
+<rect x="36" y="202" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="48" cy="217.5" r="3" fill="#60a5fa"/>
+<text x="57" y="221.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">loom</text>
+<text x="46" y="237" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Model-swappable grounding</text>
+</g>
+<g class="in" style="animation-delay:0.14s">
+<rect x="266" y="58" width="222" height="204" rx="12" fill="#111827" stroke="#253358"/>
+<rect x="280" y="58" width="44" height="3" rx="1.5" fill="#a855f7"/>
+<text x="280" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" font-weight="600" fill="#a855f7">02 · EXECUTE &amp; GOVERN</text>
+<rect x="278" y="100" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="290" cy="115.5" r="3" fill="#a855f7"/>
+<text x="299" y="119.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">agentbox</text>
+<text x="288" y="135" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Nix sovereign container</text>
+<rect x="278" y="151" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="290" cy="166.5" r="3" fill="#a855f7"/>
+<text x="299" y="170.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">stratum</text>
+<text x="288" y="186" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Multi-tenant sovereign node</text>
+<rect x="278" y="202" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="290" cy="217.5" r="3" fill="#a855f7"/>
+<text x="299" y="221.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">dream-engine</text>
+<text x="288" y="237" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Evidence-gated evolution</text>
+</g>
+<g class="in" style="animation-delay:0.28s">
+<rect x="508" y="58" width="222" height="204" rx="12" fill="#111827" stroke="#253358"/>
+<rect x="522" y="58" width="44" height="3" rx="1.5" fill="#fbbf24"/>
+<text x="522" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" font-weight="600" fill="#fbbf24">03 · OWN &amp; EXCHANGE</text>
+<rect x="520" y="100" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="532" cy="115.5" r="3" fill="#fbbf24"/>
+<text x="541" y="119.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">solid-pod-rs</text>
+<text x="530" y="135" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Rust Solid Pod server</text>
+<rect x="520" y="151" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="532" cy="166.5" r="3" fill="#fbbf24"/>
+<text x="541" y="170.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">nostr-rust-forum</text>
+<text x="530" y="186" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Leptos WASM + Workers</text>
+<rect x="520" y="202" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="532" cy="217.5" r="3" fill="#fbbf24"/>
+<text x="541" y="221.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">sidestr-rs</text>
+<text x="530" y="237" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">did:nostr sidechain wallets</text>
+</g>
+<g class="in" style="animation-delay:0.42s">
+<rect x="750" y="58" width="222" height="204" rx="12" fill="#111827" stroke="#253358"/>
+<rect x="764" y="58" width="44" height="3" rx="1.5" fill="#22d3ee"/>
+<text x="764" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" font-weight="600" fill="#22d3ee">04 · SPATIAL &amp; HARNESS</text>
+<rect x="762" y="100" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="774" cy="115.5" r="3" fill="#22d3ee"/>
+<text x="783" y="119.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">codescape</text>
+<text x="772" y="135" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">3D codebase + voice XR</text>
+<rect x="762" y="151" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="774" cy="166.5" r="3" fill="#22d3ee"/>
+<text x="783" y="170.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">Vitrine</text>
+<text x="772" y="186" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Video to 3D scene to UE5</text>
+<rect x="762" y="202" width="198" height="43" rx="8" fill="#0b0f19" stroke="#1f2937"/>
+<circle cx="774" cy="217.5" r="3" fill="#22d3ee"/>
+<text x="783" y="221.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13.5" font-weight="600" fill="#f0f6fc">sealmap</text>
+<text x="772" y="237" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="11.5" fill="#8b949e">Sealed code &amp; diagram maps</text>
+</g>
+<g class="in" style="animation-delay:0.60s">
+  <rect x="24" y="276" width="952" height="28" rx="8" fill="#111827" stroke="#253358"/>
+  <path class="busflow" pathLength="100" d="M36 276H964" stroke="url(#bus)"/>
+  <text x="500" y="294.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#8b949e">shared substrate  ·  secp256k1 did:nostr  ·  OWL 2 EL / SPARQL  ·  Solid LDP / WAC  ·  Rust · WASM · Nix</text>
+</g>
+</svg>

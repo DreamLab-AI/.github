@@ -1,52 +1,46 @@
-# Dr. John O'Hare
+<a href="https://dreamlab-ai.com/"><img src="assets/hero.svg" width="100%" alt="DreamLab AI. Applied Innovation Lab in the UK Lake District. Agent meshes, semantics, sovereign data, XR."></a>
 
-**AI Consultant | Spatial Computing & Decentralised Systems Researcher | Founder @ DreamLab AI Consulting Ltd. | Associate Director R&D @ DreamLab (MediaCityUK)**
+**DreamLab AI** is an Applied Innovation Lab in the UK Lake District. We build open-source infrastructure for governed AI agent meshes, formal semantics, self-sovereign data and immersive XR, working alongside a network of 40+ deep-tech specialists.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jjohare-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/jjohare/) [![GitHub](https://img.shields.io/badge/GitHub-jjohare-lightgrey?style=flat&logo=github)](https://github.com/jjohare) [![Nostr](https://img.shields.io/badge/Nostr-npub…aa9-purple?style=flat)](https://snort.social/p/npub1hl8jp4rj7ra3gweredd787s2qsx5y9mtw8mnegnj76gjk8tz53fqdcraa9) [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5209--7754-brightgreen?style=flat&logo=orcid)](https://orcid.org/0000-0001-5209-7754)
+Our engineering estate connects through [VisionFlow](https://www.visionflow.info/): agents work over shared knowledge while people keep cryptographic authority over identity, storage and accepted knowledge.
 
----
+<img src="assets/pillars.svg" width="100%" alt="What DreamLab AI builds: agent meshes, shared semantics, sovereign data, spatial and applied R&D.">
 
-I'm the founder of **DreamLab AI Consulting Ltd.**, providing specialist consultancy and R&D services focused on the strategic implementation of cutting-edge technologies. My core areas of expertise include:
+## Architecture
 
-*   🤖 **Generative AI & Agentic Systems:** Developing and integrating Large Language Models (LLMs), diffusion models (like Stable Diffusion via ComfyUI), and designing complex AI workflows and agentic architectures. Expertise in AI Ops and product development (Patents Pending).
-*   🌐 **Spatial Computing & Immersive Experiences:** Leveraging 25+ years in mixed reality, telepresence (PhD focus), virtual production, and human-computer interaction. Designing and building high-performance visualisation platforms and collaborative environments (e.g., CAVE systems, large screen XR).
-*   🔗 **Decentralised Technologies & Protocols:** Researching and applying technologies like Bitcoin, Lightning Network, and Nostr for secure, transparent, and equitable access, governance, micro-transactions, and novel economic models within digital spaces.
-*   🧠 **Knowledge Management & GraphRAG:** Developing advanced systems like VisionFlow, transforming knowledge bases (e.g., Logseq) into interactive 3D visualisations using WebXR, GPU acceleration, and AI-enhanced analysis (Graph RAG).
-*   🔧 **Open Source Development:** Committed to contributing open-source tools and research outputs. You can find relevant work primarily across my personal repositories and the [DreamLab-AI GitHub Organisation](https://github.com/DreamLab-AI). <!-- Adjust org link if needed -->
+<a href="https://github.com/DreamLab-AI/VisionFlow"><img src="assets/architecture.svg" width="100%" alt="VisionFlow open-source architecture: ontomark, VisionClaw, loom, agentbox, stratum, dream-engine, solid-pod-rs, nostr-rust-forum, sidestr-rs, codescape, Vitrine and sealmap."></a>
 
-DreamLab AI Consulting Ltd. is an integral part of the broader **DreamLab collective** based at MediaCityUK, Manchester. As Associate Director R&D within this group of ~25 leading creative technologists, I help steer engineering management and innovation, particularly focusing on AI-assisted workflows, immersive technology, access, governance, and ethics. We are an HP AI Lighthouse Partner.
+## Open-source estate
 
----
+| Repository | What it owns |
+|---|---|
+| [**VisionFlow**](https://github.com/DreamLab-AI/VisionFlow) | Ecosystem architecture, compatibility matrix and specifications tying the DreamLab stack together. |
+| [**VisionClaw**](https://github.com/DreamLab-AI/VisionClaw) | Knowledge graph engine for Obsidian vaults: 3D and XR (WebXR/OpenXR, Godot), CUDA force physics, OWL 2 EL reasoning and embodied agent swarms. |
+| [**ontomark**](https://github.com/DreamLab-AI/ontomark) | Ontologies in Markdown: typed model, OWL 2 EL reasoner and RDF compiler in native Rust and WASM, with an [Obsidian plugin](https://github.com/DreamLab-AI/ontomark-obsidian). |
+| [**loom**](https://github.com/DreamLab-AI/loom) | Model-swappable grounding node behind an OpenAI-compatible interface, serving ontology-grounded context to agent runtimes. |
+| [**agentbox**](https://github.com/DreamLab-AI/agentbox) | Nix-built sovereign agent container with `did:nostr` identities, vector memory, curated skills and manifest-gated composition. |
+| [**stratum**](https://github.com/DreamLab-AI/stratum) | Multi-tenant sovereign node in Rust: member-owned Solid pods, `did:nostr` identity, owner-signed grants and rootless job isolation. |
+| [**solid-pod-rs**](https://github.com/DreamLab-AI/solid-pod-rs) | Rust-native Solid Pod server with LDP, Web Access Control, Solid-OIDC, NIP-98 and git-versioned storage. |
+| [**nostr-rust-forum**](https://github.com/DreamLab-AI/nostr-rust-forum) | Decentralised community forum in Rust: Leptos WASM client, five Cloudflare Workers, passkey auth, Solid pods and a retro BBS client. |
+| [**sidestr-rs**](https://github.com/DreamLab-AI/sidestr-rs) | Rust port of sidestr sidechains, where a `did:nostr` key acts as a sidechain wallet. |
+| [**codescape**](https://github.com/DreamLab-AI/codescape) | Human and agent voice collaboration around a near-real-time 3D view of a codebase on desktop and XR. |
+| [**Vitrine**](https://github.com/DreamLab-AI/Vitrine) | Capture-adaptive video to structured 3D scene to Unreal Engine 5.8 pipeline. |
+| [**dream-engine**](https://github.com/DreamLab-AI/dream-engine) | Evidence-gated nightly repository evolution: frozen manifests, pure acceptance gates and pairwise selection. |
+| [**sealmap**](https://github.com/DreamLab-AI/sealmap) | Deterministic code maps and sealed diagram contracts for LLM development harnesses. |
+| [**prose-sanitiser**](https://github.com/DreamLab-AI/prose-sanitiser) | Deterministic AI-provenance stripping and UK-English prose linting in Rust. |
+| [**systemscape**](https://github.com/DreamLab-AI/systemscape) | Interactive 3D terminal landscapes for system telemetry and agent work history. |
+| [**dreamlab-ai-website**](https://github.com/DreamLab-AI/dreamlab-ai-website) | Branded edge deployment for [dreamlab-ai.com](https://dreamlab-ai.com/) and its live Nostr forum at [/community/](https://dreamlab-ai.com/community/). |
 
-## Research Philosophy & Focus
+Most core crates are published in Rust on [crates.io](https://crates.io/users/jjohare) (75+ crates across `solid-pod-rs`, `nostr-bbs-*`, `ontomark-*`, `sealmap-*`, `sidestr-*`, `prose-sanitiser` and `dream-gate`).
 
-My work is driven by the convergence of AI, spatial computing, and decentralised systems. I am particularly interested in:
+## Research, training and standards
 
-*   **Augmented Intelligence:** Using AI not just to automate, but to enhance human creativity, collaboration, and decision-making.
-*   **Equity of Access:** Exploring how open protocols and decentralised infrastructure can provide more equitable access to advanced digital tools and economic opportunities, particularly for underserved global communities.
-*   **Convergence & Disruption:** Analysing how these technologies are merging and fundamentally reshaping industries, collaboration patterns, and digital society. I have a long-standing interest in Bitcoin as a non-trivial disruptive force.
-*   **Trust & Governance in Digital Spaces:** Designing systems that are transparent, verifiable, and support robust governance models for both human and AI actors.
+- **Residential programmes and co-creation:** 1 to 3 day deep-tech training and embedded R&D sprints at our Lake District facility with 40+ specialists ([programmes](https://dreamlab-ai.com/programmes/) · [co-create](https://dreamlab-ai.com/co-create/)).
+- **Open curriculum:** Free 10-phase, 57+ hour self-guided AI engineering and knowledge-work workshops at [dreamlab-ai.com/workshops](https://dreamlab-ai.com/workshops/).
+- **Published corpus:** Open ontology testbed at [narrativegoldmine.com](https://narrativegoldmine.com/), built from [DreamLab-AI/knowledgeGraph](https://github.com/DreamLab-AI/knowledgeGraph).
+- **Standards and community:** Active across the W3C [Semantic Agent Communication Community Group](https://www.w3.org/community/s-agent-comm/), the [Agentic Alliance](https://agenticalliance.com/), the [Agentics Foundation](https://agentics.org/) (Cumbria chapter) and BSI committee IST/31 (Immersive Technologies).
+- **Recent writing:** [Owned Edits to a Shared Decision Rule](https://arxiv.org/abs/2611.15917) (2026) · [The Copy Ceiling](https://arxiv.org/abs/2609.24885) (2026) · [Dream machine: the next creative economy](https://arxiv.org/abs/2606.26114) (2026) · [Research lineage](https://dreamlab-ai.com/research/).
 
-I believe in building practical, impactful solutions grounded in deep technical understanding and a commitment to open collaboration.
+## Elsewhere
 
----
-
-## Technical Proficiencies
-
-*   **Core Areas:** AI/ML (GenAI, LLMs, Agentics), Immersive XR (Unity, Unreal, WebXR, MiddleVR, NeRF), Decentralised Systems (Bitcoin, Lightning, Nostr), System Design & Integration, Cloud/vGPU, High-End Visualisation (LED/Projection), Tracking Systems (MoSys, Vicon).
-*   **Programming & Tools:** Python, Vibe Coding, Linux/OSX/Windows Server, Networking, Cyber Security fundamentals, 3D Modelling/Printing, Data Analytics, PRINCE2 Agile Practitioner.
-*   **Management:** Thought Leadership, Engineering Management (leading teams up to 15), Product Design & Development, Startup Experience, Stakeholder Management, Research Strategy.
-
----
-
-## Let's Connect
-
-I'm always open to discussing innovative projects, research collaborations, or consultancy opportunities.
-
-*   **Consultancy Enquiries:** [john@thedreamlab.uk](mailto:john@thedreamlab.uk) <!-- Or use john@xrsystems.uk if preferred -->
-*   **LinkedIn:** [linkedin.com/in/jjohare](https://www.linkedin.com/in/jjohare/)
-*   **GitHub:** [github.com/jjohare](https://github.com/jjohare)
-*   **Nostr:** `npub1hl8jp4rj7ra3gweredd787s2qsx5y9mtw8mnegnj76gjk8tz53fqdcraa9`
-*   **Explore my public notes & graph (Work in Progress):** [Logseq research pages](https://narrativegoldmine.com//#/graph)
-
-*(Previously @ University of Salford, PathwayXR, Flossverse, Neocadia)*
+[dreamlab-ai.com](https://dreamlab-ai.com/) · [visionflow.info](https://www.visionflow.info/) · [Community forum](https://dreamlab-ai.com/community/) · [Workshops](https://dreamlab-ai.com/workshops/) · [Founder (@jjohare)](https://github.com/jjohare) · [info@dreamlab-ai.com](mailto:info@dreamlab-ai.com)
